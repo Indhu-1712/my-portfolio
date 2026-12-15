@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Indhu – Aspiring Software Developer</title>
+<meta name="description" content="Portfolio of Indhu, a Computer Science Engineering student building web applications with Python, Flask and JavaScript.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="#top">Indhu</a>
+  <nav id="menu" aria-label="Sections">
+    <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a>
+    <a href="#education">Education</a><a href="#achievements">Achievements</a><a href="#contact">Contact</a>
+  </nav>
+  <button id="theme" aria-label="Switch between light and dark theme">Dark</button>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-text">
+      <p class="hello">Hi, I'm</p>
+      <h1 id="name"></h1>
+      <p class="role"><span id="role"></span><i class="caret" aria-hidden="true"></i></p>
+      <p id="tagline" class="lead"></p>
+      <div class="actions"><a class="btn primary" href="#projects">See my projects</a><a class="btn" href="#contact">Contact me</a></div>
+    </div>
+    <figure class="photo"><img id="photo" alt="Portrait of Indhu"></figure>
+  </section>
+
+  <section id="about"><h2>About me</h2><p id="about-text" class="lead"></p>
+    <p class="objective"><b>Career objective.</b> <span id="objective"></span></p></section>
+
+  <section id="skills"><h2>Technical skills</h2>
+    <div id="skill-tabs" class="tabs" role="tablist"></div><div id="skill-list" class="chips" role="tabpanel"></div></section>
+
+  <section id="projects"><h2>Projects</h2><div id="project-list" class="projects"></div></section>
+
+  <section id="education"><h2>Education</h2><ol id="edu-list" class="timeline"></ol></section>
+
+  <section id="achievements"><h2>Certifications &amp; achievements</h2>
+    <div class="two"><div><h3>Certifications</h3><ul id="cert-list" class="plain"></ul></div>
+    <div><h3>Achievements</h3><ul id="ach-list" class="plain"></ul></div></div></section>
+
+  <section id="contact"><h2>Contact</h2>
+    <div class="two"><div><p class="lead">Have an opportunity or a project idea? Send me a message.</p><div id="links" class="actions"></div></div>
+    <form id="form"><label>Your name<input name="n" required></label><label>Your email<input name="e" type="email" required></label>
+      <label>Message<textarea name="m" rows="4" required></textarea></label><button class="btn primary" type="submit">Send message</button><p id="form-note" role="status"></p></form></div></section>
+</main>
+<footer>© <span id="year"></span> Indhu</footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
