@@ -3,7 +3,7 @@ const DATA = {
   name: "Indhu",
   roles: ["Aspiring Software Developer", "Web Developer", "Python & Flask Builder"],
   tagline: "Computer Science Engineering student passionate about software development, web technologies, and building innovative solutions to real-world problems.",
-  photo: "assets/indhu.png",
+  photo: "indhu.png",
   about: "I am a motivated Computer Science Engineering student at Narayana Engineering College, Nellore, with a strong interest in software development and web technologies. I enjoy learning new programming skills, developing interactive web applications, and solving real-world problems through technology. I am eager to enhance my technical knowledge and grow as a software professional.",
   objective: "To apply my programming and software development skills in a challenging environment, contribute to innovative projects, and grow as a skilled software professional.",
   // Add your links here. Empty ones are hidden automatically.
